@@ -35,7 +35,7 @@
   };
   const iconMarkup = (name) => `<i data-lucide="${name}" aria-hidden="true"></i>`;
   const GAMES = [
-    { id: 'bioquiz', title: 'BioQuiz', icon: 'circle-help', description: 'Responda perguntas sobre termos, definições e elementos etimológicos validados.', modes: [['misto','Misto'],['termo_definicao','Termo → definição'],['definicao_termo','Definição → termo'],['radical_significado','Elemento → significado'],['significado_radical','Significado → elemento']] },
+    { id: 'bioquiz', title: 'Simulado: BioQuiz', icon: 'circle-help', description: 'Responda perguntas sobre termos, definições e elementos etimológicos validados.', modes: [['misto','Misto'],['termo_definicao','Termo → definição'],['definicao_termo','Definição → termo'],['radical_significado','Elemento → significado'],['significado_radical','Significado → elemento']] },
     { id: 'familia_palavras', title: 'Família de palavras', icon: 'network', description: 'Leia o significado de um radical e marque todos os termos que o utilizam.' },
     { id: 'memoria', title: 'Memória', icon: 'layers', description: 'Encontre pares de termos e definições ou de radicais e significados.' },
     { id: 'decifrador', title: 'Decifrador', icon: 'scan-search', description: 'Use a definição biológica como pista e descubra o termo com as letras embaralhadas.' }
